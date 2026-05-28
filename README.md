@@ -2,36 +2,57 @@
 
 A highly customizable and easy-to-use Date and Time picker for Flutter applications. This library provides a unified, two-step dialog flow to select both a date and a time in a single interaction.
 
+## When To Use
+Use **Flutter Date Time Picker** when you need:
+
+*   Unified Date and Time selection in a single flow
+*   Booking systems (Appointments, Flights, Hotels)
+*   Event scheduling
+*   Reminder settings
+*   Task management apps
+*   Clean and consistent Material Design UI
+
+This package helps reduce the friction of opening separate date and time dialogs, providing a smoother experience for your users.
+
+## Perfect For
+✅ Booking Apps ✅ Scheduling Systems ✅ Enterprise Apps ✅ Task Managers ✅ Fast Flutter Development ✅ Reusable UI Systems
+
 ## Features
+| Feature | Supported |
+| :--- | :--- |
+| Unified Date & Time Flow | ✅ |
+| Material Design UI | ✅ |
+| Range Support (`firstDate`, `lastDate`) | ✅ |
+| Initial Value Selection | ✅ |
+| Custom Context Integration | ✅ |
+| Step-by-step Navigation | ✅ |
+| Automatic Date Formatting | ✅ |
 
-- **Unified Flow**: Combines date and time selection into one cohesive multi-step dialog.
-- **Material Design**: Built using standard Material Design components for a familiar user experience.
-- **Range Support**: Easily set `firstDate` and `lastDate` constraints.
-- **Lightweight**: Minimum dependencies, focusing on core functionality.
-- **Fully Integrated**: Works seamlessly with Flutter's built-in `showDialog` patterns.
+## Parameters
 
-## Getting Started
+### `showDateTimePicker` Function
+| Parameter | Type | Default | Description |
+| :--- | :--- | :--- | :--- |
+| `context` | `BuildContext` | **Required** | The context in which to show the dialog |
+| `initialDateTime` | `DateTime` | **Required** | The initial date and time to display |
+| `firstDate` | `DateTime` | **Required** | The earliest date the user is allowed to pick |
+| `lastDate` | `DateTime` | **Required** | The latest date the user is allowed to pick |
 
-### Installation
-
-Add this to your package's `pubspec.yaml` file:
+## Installation
+Add dependency in `pubspec.yaml`
 
 ```yaml
 dependencies:
   flutter_date_time_picker_library:
-    path: path/to/library # Use 'path' for local development or the git URL
+    path: path/to/library # Use local path or git URL
 ```
 
-### Usage
-
-Import the library:
-
+## Import
 ```dart
 import 'package:flutter_date_time_picker_library/flutter_date_time_picker_library.dart';
 ```
 
-Call the `showDateTimePicker` function:
-
+## Usage Example
 ```dart
 final DateTime? picked = await showDateTimePicker(
   context: context,
@@ -46,20 +67,18 @@ if (picked != null) {
 ```
 
 ## Running the Demo
+A sample application is provided in the `datetimetest` directory.
 
-A sample application is provided in the `datetimetest` directory. To run it:
-
-1. Navigate to the demo directory:
-   ```bash
-   cd datetimetest
-   ```
-2. Run the app:
-   ```bash
-   flutter run
-   ```
+1.  Navigate to the demo directory:
+    ```bash
+    cd datetimetest
+    ```
+2.  Run the app:
+    ```bash
+    flutter run
+    ```
 
 ## Running Tests
-
 To ensure the library is working correctly, you can run the included unit tests:
 
 ```bash
@@ -67,5 +86,24 @@ flutter test
 ```
 
 ## License
+MIT License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+Copyright (c) 2026 Excelsior Technologies
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
