@@ -13,8 +13,8 @@ Use **Flutter Date Time Picker** when you need:
 *   Clean and consistent Material Design UI
 
 This package helps reduce the friction of opening separate date and time dialogs, providing a smoother experience for your users.
-##Demo
-![Demo Video](date_time_picker.mp4)
+## Demo
+![Demo Video](assets/date%20time%20picker.mp4)
 
 ## Perfect For
 ✅ Booking Apps ✅ Scheduling Systems ✅ Enterprise Apps ✅ Task Managers ✅ Fast Flutter Development ✅ Reusable UI Systems
