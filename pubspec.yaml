@@ -1,7 +1,7 @@
 name: flutter_date_time_picker_library
-description: "A new Flutter project."
+description: "A highly customizable date and time picker library for Flutter applications."
 version: 0.0.1
-homepage:
+homepage: https://github.com/yash2004jani/flutter_date_time_picker_library.git
 
 environment:
   sdk: ^3.12.0
@@ -10,6 +10,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  intl: ^0.20.2
 
 dev_dependencies:
   flutter_test:
