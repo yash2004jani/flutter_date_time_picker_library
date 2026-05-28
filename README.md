@@ -1,39 +1,71 @@
-<!--
-This README describes the package. If you publish this package to pub.dev,
-this README's contents appear on the landing page for your package.
+# Flutter Date Time Picker Library
 
-For information about how to write a good package README, see the guide for
-[writing package pages](https://dart.dev/tools/pub/writing-package-pages).
-
-For general information about developing packages, see the Dart guide for
-[creating packages](https://dart.dev/guides/libraries/create-packages)
-and the Flutter guide for
-[developing packages and plugins](https://flutter.dev/to/develop-packages).
--->
-
-TODO: Put a short description of the package here that helps potential users
-know whether this package might be useful for them.
+A highly customizable and easy-to-use Date and Time picker for Flutter applications. This library provides a unified, two-step dialog flow to select both a date and a time in a single interaction.
 
 ## Features
 
-TODO: List what your package can do. Maybe include images, gifs, or videos.
+- **Unified Flow**: Combines date and time selection into one cohesive multi-step dialog.
+- **Material Design**: Built using standard Material Design components for a familiar user experience.
+- **Range Support**: Easily set `firstDate` and `lastDate` constraints.
+- **Lightweight**: Minimum dependencies, focusing on core functionality.
+- **Fully Integrated**: Works seamlessly with Flutter's built-in `showDialog` patterns.
 
-## Getting started
+## Getting Started
 
-TODO: List prerequisites and provide or point to information on how to
-start using the package.
+### Installation
 
-## Usage
+Add this to your package's `pubspec.yaml` file:
 
-TODO: Include short and useful examples for package users. Add longer examples
-to `/example` folder.
-
-```dart
-const like = 'sample';
+```yaml
+dependencies:
+  flutter_date_time_picker_library:
+    path: path/to/library # Use 'path' for local development or the git URL
 ```
 
-## Additional information
+### Usage
 
-TODO: Tell users more about the package: where to find more information, how to
-contribute to the package, how to file issues, what response they can expect
-from the package authors, and more.
+Import the library:
+
+```dart
+import 'package:flutter_date_time_picker_library/flutter_date_time_picker_library.dart';
+```
+
+Call the `showDateTimePicker` function:
+
+```dart
+final DateTime? picked = await showDateTimePicker(
+  context: context,
+  initialDateTime: DateTime.now(),
+  firstDate: DateTime(2000),
+  lastDate: DateTime(2100),
+);
+
+if (picked != null) {
+  print("Selected Date & Time: $picked");
+}
+```
+
+## Running the Demo
+
+A sample application is provided in the `datetimetest` directory. To run it:
+
+1. Navigate to the demo directory:
+   ```bash
+   cd datetimetest
+   ```
+2. Run the app:
+   ```bash
+   flutter run
+   ```
+
+## Running Tests
+
+To ensure the library is working correctly, you can run the included unit tests:
+
+```bash
+flutter test
+```
+
+## License
+
+This project is licensed under the MIT License - see the LICENSE file for details.

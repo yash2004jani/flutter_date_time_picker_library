@@ -1,28 +1,23 @@
 import 'package:flutter/material.dart';
 import 'date_picker_view.dart';
 import 'time_picker_view.dart';
-
 class DateTimePicker extends StatefulWidget {
   final DateTime initialDateTime;
   final DateTime firstDate;
   final DateTime lastDate;
-
   const DateTimePicker({
     super.key,
     required this.initialDateTime,
     required this.firstDate,
     required this.lastDate,
   });
-
   @override
   State<DateTimePicker> createState() => _DateTimePickerState();
 }
-
 class _DateTimePickerState extends State<DateTimePicker> {
   late DateTime _selectedDate;
   late TimeOfDay _selectedTime;
   int _currentStep = 0;
-
   @override
   void initState() {
     super.initState();
